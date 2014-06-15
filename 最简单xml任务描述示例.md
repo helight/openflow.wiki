@@ -5,7 +5,7 @@
 4. 结束节点：end节点，和start节点一样，不做任何事情，只是表示一个任务的结束点。
 
 web画图展示：
-
+![测试demo](https://raw.githubusercontent.com/helight/openflow/master/openflow/doc/demo_flow.png)
 
 <?xml version="1.0" encoding="utf-8" ?> 
 <template>  
