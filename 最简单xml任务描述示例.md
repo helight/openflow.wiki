@@ -1,12 +1,13 @@
-整个xml分为4部分：
+### 整个xml分为4部分：
 1. 前面对任务整体描述：这个任务的名字，描述和一些其它属性
 2. 起始节点：start节点，start节点不做任何事情，只是一个任务的起始描述标志
 3. shell_process节点，具体的shell执行节点，这里面描述了这个shell脚本的名称和基本描述，执行节点的ip信息，还有最重要的shell命令
 4. 结束节点：end节点，和start节点一样，不做任何事情，只是表示一个任务的结束点。
 
-web画图展示：
+### web画图展示：
 ![测试demo](https://raw.githubusercontent.com/helight/openflow/master/openflow/doc/demo_flow.png)
 
+### 对应的xml描述文件：
 <?xml version="1.0" encoding="utf-8" ?> 
 <template>  
     <name>  <![CDATA[测试test]]>    </name>   
