@@ -8,6 +8,8 @@
 ![测试demo](https://raw.githubusercontent.com/helight/openflow/master/openflow/doc/demo_flow.png)
 
 ### 3.对应的xml描述文件：
+[https://github.com/helight/openflow/blob/master/openflow/doc/demo.xml](xml源文件)
+
 <?xml version="1.0" encoding="utf-8" ?> 
 <template>  
     <name>  <![CDATA[测试test]]>    </name>   
