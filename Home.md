@@ -1,1 +1,31 @@
-Welcome to the openflow wiki!
+### 项目发起者  
+
+* 许振文    
+github: https://github.com/helight  
+email:   
+website: http://zhwen.org/  
+
+### 项目导师
+* 陈莉君
+website: http://www.kerneltravel.net/
+
+### 前端人员
+
+* 马庆祥  
+github:  
+email:  
+
+* 徐婷  
+github:  
+email:  
+
+### 后台人员  
+
+* 任镇  
+github: https://github.com/renzhengeek  
+email: renzhengeek@163.com   
+website: renzhengeek.cn  
+
+* 寇文龙  
+github:  https://github.com/kobemiller
+email:  kobemiller@126.com
