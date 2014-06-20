@@ -1,13 +1,13 @@
+### 项目导师
+* 陈莉君
+website: http://www.kerneltravel.net/
+
 ### 项目发起者  
 
 * 许振文    
 github: https://github.com/helight  
 email:   
 website: http://zhwen.org/  
-
-### 项目导师
-* 陈莉君
-website: http://www.kerneltravel.net/
 
 ### 前端人员
 
