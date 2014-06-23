@@ -1,5 +1,5 @@
 ### 项目导师
-* 陈莉君
+* 陈莉君  
 website: http://www.kerneltravel.net/
 
 ### 项目发起者  
@@ -27,5 +27,5 @@ email: renzhengeek@163.com
 website: renzhengeek.cn  
 
 * 寇文龙  
-github:  https://github.com/kobemiller
+github:  https://github.com/kobemiller  
 email:  kobemiller@126.com
