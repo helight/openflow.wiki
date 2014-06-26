@@ -12,8 +12,8 @@ website: http://zhwen.org/
 ### 前端人员
 
 * 马庆祥  
-github:  
-email:  
+github: https://github.com/xymaqingxiang
+email: xymaqingxiang@163.com  
 
 * 徐婷  
 github:  
