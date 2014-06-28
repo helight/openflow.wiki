@@ -17,8 +17,8 @@ email: xymaqingxiang@163.com
 website: http://home.cnblogs.com/u/xymqx/ 
 
 * 徐婷  
-github:  
-email:  
+github: https://github.com/morning-sunshine 
+email:  1270767470@qq.com
 
 ### 后台人员  
 
