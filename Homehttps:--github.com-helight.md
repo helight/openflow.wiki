@@ -31,6 +31,3 @@ website: renzhengeek.cn
 github:  https://github.com/kobemiller  
 email:  kobemiller@126.com
 
-`sdfasdf
-
-sadf`
